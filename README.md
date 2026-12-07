@@ -42,6 +42,10 @@ Assess payment economics: Compare relevant costs, order values and product mix b
 Monitor performance: Track revenue, net profit, margin, orders and AOV across categories, subcategories and payment methods.
 
 # Dashboards
-Product category dashboard: https://public.tableau.com:9443/views/SALESPERFORMANCEANALYISPRODUCTSUBCATEGORY/PRODUCTCATEGORY?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-Product subcategory dashboard: https://public.tableau.com/shared/D5MNNRD92?:display_count=n&:origin=viz_share_link
-Pament mode: https://public.tableau.com:9443/views/ecommercesalesanalysis_report1/PAYMENTMODEREVENUEANDPROFIT?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+#Product category dashboard: https://public.tableau.com:9443/views/SALESPERFORMANCEANALYISPRODUCTSUBCATEGORY/PRODUCTCATEGORY?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+# Product subcategory dashboard: 
+https://public.tableau.com/shared/D5MNNRD92?:display_count=n&:origin=viz_share_link
+
+# Pament mode:
+https://public.tableau.com:9443/views/ecommercesalesanalysis_report1/PAYMENTMODEREVENUEANDPROFIT?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
